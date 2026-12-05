@@ -58,3 +58,6 @@ This project presents an interactive Retail Sales Dashboard developed using Micr
 
 Nallapareddy Sindhu
 
+## Dashboard Preview
+
+![Power BI Dashboard](Dashboard_Preview.png)
